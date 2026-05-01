@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-[#FFFBEB] overflow-x-hidden;
+  font-family: var(--font-sans);
+}
+
+.naturales-card {
+  @apply bg-[#E7F5E9] rounded-[40px] border-b-[12px] border-[#2D9E47] shadow-xl;
+}
+
+.matematica-card {
+  @apply bg-[#E8EAF6] rounded-[40px] border-b-[12px] border-[#3F51B5] shadow-xl;
+}
+
+.card-shadow {
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.1);
+}
+
+.btn-press {
+  @apply transition-all active:translate-y-1 active:shadow-none;
+}
+
+.font-black {
+  font-weight: 900;
+}
